@@ -1,0 +1,2 @@
+- [ ] Dto / Service 책임 정리 
+  - `ex) ApiController에서 parentId 여부에 따라 응답 if / else 처리한 부분`
