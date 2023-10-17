@@ -5,3 +5,4 @@
   - 현재 application.yml이 프로필 별로 정리 되어있지 않고, 빌드 과정도 일원화 되어있지 않아 정리가 필요함
   - application.yml 관리에 대해 논의 필요
 - [ ] POST transaction 에서 senderId, receiverId 를 제외한다?
+- [ ] member 모델에 tx 관계 설정
