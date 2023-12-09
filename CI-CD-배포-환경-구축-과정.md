@@ -1,3 +1,11 @@
+# EC2 배포의 경우
+
+docker 설치
+https://docs.docker.com/engine/install/ubuntu/
+
+* user에게 docker 명령어 사용 권한 부여
+sudo usermod -aG docker ${USER}
+
 1. EC2에 AWS Cli 설치
 https://sonit.tistory.com/6
 
@@ -24,3 +32,6 @@ aws ecr describe-repositories
 ```
 docker pull {계정ID}.dkr.ecr.ap-northeast-2.amazonaws.com/tiggle-core:latest
 ```
+
+
+# ECS 배포의 경우
